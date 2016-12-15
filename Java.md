@@ -21,11 +21,6 @@ Joueur
 - Pion
 - MeilleurScore
 
-Tâches : 
-- Cédric, Vue
-- Lucas, aide à la vue
-
-
 Vue : 
 - 64 cases
 - Panel de stat
