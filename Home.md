@@ -3,7 +3,7 @@
 Page idée:
 Ligne en 1D
 
-**Classes : **
+**Classes : **\n
 Grille
 Joueur
 Pion
