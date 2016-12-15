@@ -4,13 +4,14 @@ Page idée:
 Ligne en 1D
 
 **Classes**
-Grille
-Joueur
+Grid
+Gamer
 Pion
-ControlBouton
+ControlButton
 ControlGroup
 View
 Model
+Engine
 
 **Classes :**
 
@@ -29,7 +30,4 @@ Joueur
 
 
 Tâches : 
-Théo : Jeux
-Yan  paie la bouteille
-Lucas fait un massage a Cédric
-Cédric se touche
+
