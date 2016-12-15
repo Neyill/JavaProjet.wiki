@@ -3,11 +3,14 @@
 Page idée:
 Ligne en 1D
 
-Classes : 
+**Classes : **
 Grille
 Joueur
 Pion
-listeJoueur
+ControlBouton
+ControlGroup
+View
+Model
 
 **Classes :**
 
