@@ -1,4 +1,4 @@
-**# Projet Java**
+### **Projet Java**
 
 Page idée:
 - Ligne en 1D
@@ -11,7 +11,7 @@ Page idée:
 - ControlGroup
 - View
 - Model
-- Engine
+- *Traitement* (Engine)
 
 **Classes :**
 
@@ -19,15 +19,6 @@ Joueur
 - Nom
 - Pion
 - MeilleurScore
-
-
-
-
-
-
-
-
-
 
 Tâches : 
 
