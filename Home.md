@@ -1,9 +1,9 @@
 **# Projet Java**
 
-Page idée:
+Page idée²
 Ligne en 1D
 
-**Classes : **\n
+**Classes**
 Grille
 Joueur
 Pion
