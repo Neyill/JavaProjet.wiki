@@ -1,6 +1,6 @@
 **# Projet Java**
 
-Page idée²
+Page idée:
 Ligne en 1D
 
 **Classes**
@@ -17,3 +17,19 @@ Model
 Joueur 
 - Nom
 - Pion
+- MeilleurScore
+
+
+
+
+
+
+
+
+
+
+Tâches : 
+Théo : Jeux
+Yan  paie la bouteille
+Lucas fait un massage a Cédric
+Cédric se touche
